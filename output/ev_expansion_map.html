@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_e784d0963971ac1d41335dae4fd47611 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_e784d0963971ac1d41335dae4fd47611" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_e784d0963971ac1d41335dae4fd47611 = L.map(
+                "map_e784d0963971ac1d41335dae4fd47611",
+                {
+                    center: [22.97, 78.65],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_54b482bab8903dbd9b80770b747e0930 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_54b482bab8903dbd9b80770b747e0930.addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+            var circle_marker_5528914f154c183c892c3c68b2eb8b82 = L.circleMarker(
+                [24.285, 72.6933],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_dd663456be7487ce0cf0976663b4dc82 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3fe3224730d214e4791bb1246ed6c921 = $(`<div id="html_3fe3224730d214e4791bb1246ed6c921" style="width: 100.0%; height: 100.0%;">         <b>Kanpur</b><br>         Population: 5,230,000<br>         Charging Stations: 1<br>         Opportunity Score: 5,230,000         </div>`)[0];
+                popup_dd663456be7487ce0cf0976663b4dc82.setContent(html_3fe3224730d214e4791bb1246ed6c921);
+            
+        
+
+        circle_marker_5528914f154c183c892c3c68b2eb8b82.bindPopup(popup_dd663456be7487ce0cf0976663b4dc82)
+        ;
+
+        
+    
+    
+            var circle_marker_290f7f5d77a9d14bd23be96c60457ea4 = L.circleMarker(
+                [22.1688, 81.6042],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_f6617a1dcf8f153699e83e4e8f2f4cf9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_223aad72b1037134238c4544cf9283e7 = $(`<div id="html_223aad72b1037134238c4544cf9283e7" style="width: 100.0%; height: 100.0%;">         <b>Gorakhpur</b><br>         Population: 2,500,000<br>         Charging Stations: 1<br>         Opportunity Score: 2,500,000         </div>`)[0];
+                popup_f6617a1dcf8f153699e83e4e8f2f4cf9.setContent(html_223aad72b1037134238c4544cf9283e7);
+            
+        
+
+        circle_marker_290f7f5d77a9d14bd23be96c60457ea4.bindPopup(popup_f6617a1dcf8f153699e83e4e8f2f4cf9)
+        ;
+
+        
+    
+    
+            var circle_marker_d63a9835f213cc72455fc085dba4cad8 = L.circleMarker(
+                [25.61, 85.1414],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_1451a8298607d84a3a33fb455055feb6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1ec602efa1c85a6afea303ba9123e1fa = $(`<div id="html_1ec602efa1c85a6afea303ba9123e1fa" style="width: 100.0%; height: 100.0%;">         <b>Patna</b><br>         Population: 2,046,652<br>         Charging Stations: 1<br>         Opportunity Score: 2,046,652         </div>`)[0];
+                popup_1451a8298607d84a3a33fb455055feb6.setContent(html_1ec602efa1c85a6afea303ba9123e1fa);
+            
+        
+
+        circle_marker_d63a9835f213cc72455fc085dba4cad8.bindPopup(popup_1451a8298607d84a3a33fb455055feb6)
+        ;
+
+        
+    
+    
+            var circle_marker_24e8787e08ed1942e86c77d38ef1312c = L.circleMarker(
+                [18.6278, 73.8131],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_af54c9fc7d3527ca15159f7d627b3401 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3702feea27e782ea643d40797f3ef803 = $(`<div id="html_3702feea27e782ea643d40797f3ef803" style="width: 100.0%; height: 100.0%;">         <b>Pimpri-Chinchwad</b><br>         Population: 1,729,320<br>         Charging Stations: 1<br>         Opportunity Score: 1,729,320         </div>`)[0];
+                popup_af54c9fc7d3527ca15159f7d627b3401.setContent(html_3702feea27e782ea643d40797f3ef803);
+            
+        
+
+        circle_marker_24e8787e08ed1942e86c77d38ef1312c.bindPopup(popup_af54c9fc7d3527ca15159f7d627b3401)
+        ;
+
+        
+    
+    
+            var circle_marker_7d2cd05d0152ba6b9a546c72e3c5c794 = L.circleMarker(
+                [22.5675, 88.37],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_8faa81c61f95b582f139513143fad437 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5fbb729ccc2937982ec7ad9533e4780e = $(`<div id="html_5fbb729ccc2937982ec7ad9533e4780e" style="width: 100.0%; height: 100.0%;">         <b>Kolkata</b><br>         Population: 21,747,000<br>         Charging Stations: 17<br>         Opportunity Score: 1,279,235         </div>`)[0];
+                popup_8faa81c61f95b582f139513143fad437.setContent(html_5fbb729ccc2937982ec7ad9533e4780e);
+            
+        
+
+        circle_marker_7d2cd05d0152ba6b9a546c72e3c5c794.bindPopup(popup_8faa81c61f95b582f139513143fad437)
+        ;
+
+        
+    
+    
+            var circle_marker_5dab62e0d944f59f339c9c9cfe5d6f60 = L.circleMarker(
+                [19.47, 72.8],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_44be07da0863ed2ad33acd85b9cba096 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a5677b96d6e3bcfa3594880ec7520216 = $(`<div id="html_a5677b96d6e3bcfa3594880ec7520216" style="width: 100.0%; height: 100.0%;">         <b>Vasai-Virar</b><br>         Population: 1,221,233<br>         Charging Stations: 1<br>         Opportunity Score: 1,221,233         </div>`)[0];
+                popup_44be07da0863ed2ad33acd85b9cba096.setContent(html_a5677b96d6e3bcfa3594880ec7520216);
+            
+        
+
+        circle_marker_5dab62e0d944f59f339c9c9cfe5d6f60.bindPopup(popup_44be07da0863ed2ad33acd85b9cba096)
+        ;
+
+        
+    
+    
+            var circle_marker_f5c750b42dae78560af233e728fd4bfd = L.circleMarker(
+                [23.7928, 86.435],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_ca5afd92982a3ba9878294a191a7ca57 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f00ec75934715c8d3b388056c757c03a = $(`<div id="html_f00ec75934715c8d3b388056c757c03a" style="width: 100.0%; height: 100.0%;">         <b>Dhanbad</b><br>         Population: 1,162,472<br>         Charging Stations: 1<br>         Opportunity Score: 1,162,472         </div>`)[0];
+                popup_ca5afd92982a3ba9878294a191a7ca57.setContent(html_f00ec75934715c8d3b388056c757c03a);
+            
+        
+
+        circle_marker_f5c750b42dae78560af233e728fd4bfd.bindPopup(popup_ca5afd92982a3ba9878294a191a7ca57)
+        ;
+
+        
+    
+    
+            var circle_marker_f3824f633bb2eb5a24faca890b675a74 = L.circleMarker(
+                [26.2944, 73.0278],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_82d687bf3178dd7167f9577202dfaabb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2d992d0c5bb93d4cd28e00464af0b751 = $(`<div id="html_2d992d0c5bb93d4cd28e00464af0b751" style="width: 100.0%; height: 100.0%;">         <b>Jodhpur</b><br>         Population: 1,033,918<br>         Charging Stations: 1<br>         Opportunity Score: 1,033,918         </div>`)[0];
+                popup_82d687bf3178dd7167f9577202dfaabb.setContent(html_2d992d0c5bb93d4cd28e00464af0b751);
+            
+        
+
+        circle_marker_f3824f633bb2eb5a24faca890b675a74.bindPopup(popup_82d687bf3178dd7167f9577202dfaabb)
+        ;
+
+        
+    
+    
+            var circle_marker_d35780f6a7d1a89f63cb4dc12c251833 = L.circleMarker(
+                [21.205, 72.84],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_97a9ddaa338e09cea1521ae8ecc87425 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3d065dbf9f27b0112575db3e81314a7f = $(`<div id="html_3d065dbf9f27b0112575db3e81314a7f" style="width: 100.0%; height: 100.0%;">         <b>Surat</b><br>         Population: 6,538,000<br>         Charging Stations: 8<br>         Opportunity Score: 817,250         </div>`)[0];
+                popup_97a9ddaa338e09cea1521ae8ecc87425.setContent(html_3d065dbf9f27b0112575db3e81314a7f);
+            
+        
+
+        circle_marker_d35780f6a7d1a89f63cb4dc12c251833.bindPopup(popup_97a9ddaa338e09cea1521ae8ecc87425)
+        ;
+
+        
+    
+    
+            var circle_marker_14d2134897778eeb91e857a807ccdc85 = L.circleMarker(
+                [30.9083, 75.8486],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_d59d6462f81e5de4be3a0ec3cb06858b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c10c8e9b3c5637f4c7d3ed23df656232 = $(`<div id="html_c10c8e9b3c5637f4c7d3ed23df656232" style="width: 100.0%; height: 100.0%;">         <b>Ludhiana</b><br>         Population: 1,618,879<br>         Charging Stations: 2<br>         Opportunity Score: 809,439         </div>`)[0];
+                popup_d59d6462f81e5de4be3a0ec3cb06858b.setContent(html_c10c8e9b3c5637f4c7d3ed23df656232);
+            
+        
+
+        circle_marker_14d2134897778eeb91e857a807ccdc85.bindPopup(popup_d59d6462f81e5de4be3a0ec3cb06858b)
+        ;
+
+        
+    
+    
+            var circle_marker_3c31344631c066a27750669b1d785c52 = L.circleMarker(
+                [28.98, 77.7064],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_51e0af0e0f59984da9369683ba0fa331 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_592c7bcd14557851dc64892e298d3259 = $(`<div id="html_592c7bcd14557851dc64892e298d3259" style="width: 100.0%; height: 100.0%;">         <b>Meerut</b><br>         Population: 1,571,434<br>         Charging Stations: 2<br>         Opportunity Score: 785,717         </div>`)[0];
+                popup_51e0af0e0f59984da9369683ba0fa331.setContent(html_592c7bcd14557851dc64892e298d3259);
+            
+        
+
+        circle_marker_3c31344631c066a27750669b1d785c52.bindPopup(popup_51e0af0e0f59984da9369683ba0fa331)
+        ;
+
+        
+    
+    
+            var circle_marker_4f97a3854120e47cd6636dc0ab849bb6 = L.circleMarker(
+                [29.964, 77.546],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_c12d68bf220b9742a704b02b1b94ffa3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6be8fbf43e96820d205ab27eb2438257 = $(`<div id="html_6be8fbf43e96820d205ab27eb2438257" style="width: 100.0%; height: 100.0%;">         <b>Saharanpur</b><br>         Population: 705,478<br>         Charging Stations: 1<br>         Opportunity Score: 705,478         </div>`)[0];
+                popup_c12d68bf220b9742a704b02b1b94ffa3.setContent(html_6be8fbf43e96820d205ab27eb2438257);
+            
+        
+
+        circle_marker_4f97a3854120e47cd6636dc0ab849bb6.bindPopup(popup_c12d68bf220b9742a704b02b1b94ffa3)
+        ;
+
+        
+    
+    
+            var circle_marker_30e7cb371c0b79db2d62871776466812 = L.circleMarker(
+                [22.3, 73.2],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_8c1761fd09a798fa067cc5c1b9963835 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_98de4e44e5fa0274c1da68f03a742038 = $(`<div id="html_98de4e44e5fa0274c1da68f03a742038" style="width: 100.0%; height: 100.0%;">         <b>Vadodara</b><br>         Population: 3,500,000<br>         Charging Stations: 5<br>         Opportunity Score: 700,000         </div>`)[0];
+                popup_8c1761fd09a798fa067cc5c1b9963835.setContent(html_98de4e44e5fa0274c1da68f03a742038);
+            
+        
+
+        circle_marker_30e7cb371c0b79db2d62871776466812.bindPopup(popup_8c1761fd09a798fa067cc5c1b9963835)
+        ;
+
+        
+    
+    
+            var circle_marker_034258667d7eaaa09b6ac287ac32948b = L.circleMarker(
+                [11.65, 78.1667],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_186a046937aeebcd42089f46565d5872 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bdceebd3fbaa411fb88a1f1280f636c1 = $(`<div id="html_bdceebd3fbaa411fb88a1f1280f636c1" style="width: 100.0%; height: 100.0%;">         <b>Salem</b><br>         Population: 693,236<br>         Charging Stations: 1<br>         Opportunity Score: 693,236         </div>`)[0];
+                popup_186a046937aeebcd42089f46565d5872.setContent(html_bdceebd3fbaa411fb88a1f1280f636c1);
+            
+        
+
+        circle_marker_034258667d7eaaa09b6ac287ac32948b.bindPopup(popup_186a046937aeebcd42089f46565d5872)
+        ;
+
+        
+    
+    
+            var circle_marker_02b5b8c785ff2f363aebe6f07a4c07b3 = L.circleMarker(
+                [23.25, 77.4167],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_addd5c5c15283555768f5b25c882564f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e90a382bd2b64115bb41d763436b0dc0 = $(`<div id="html_e90a382bd2b64115bb41d763436b0dc0" style="width: 100.0%; height: 100.0%;">         <b>Bhopal</b><br>         Population: 1,798,218<br>         Charging Stations: 3<br>         Opportunity Score: 599,406         </div>`)[0];
+                popup_addd5c5c15283555768f5b25c882564f.setContent(html_e90a382bd2b64115bb41d763436b0dc0);
+            
+        
+
+        circle_marker_02b5b8c785ff2f363aebe6f07a4c07b3.bindPopup(popup_addd5c5c15283555768f5b25c882564f)
+        ;
+
+        
+    
+    
+            var circle_marker_4bddcdc32c1ce1b9c9d988efa3cdf5d5 = L.circleMarker(
+                [27.18, 78.02],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_32a822b0e1fb978e268f9aa194e3eb48 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_37e5b179faa98d9b5708f42a87d90219 = $(`<div id="html_37e5b179faa98d9b5708f42a87d90219" style="width: 100.0%; height: 100.0%;">         <b>Agra</b><br>         Population: 1,760,285<br>         Charging Stations: 3<br>         Opportunity Score: 586,761         </div>`)[0];
+                popup_32a822b0e1fb978e268f9aa194e3eb48.setContent(html_37e5b179faa98d9b5708f42a87d90219);
+            
+        
+
+        circle_marker_4bddcdc32c1ce1b9c9d988efa3cdf5d5.bindPopup(popup_32a822b0e1fb978e268f9aa194e3eb48)
+        ;
+
+        
+    
+    
+            var circle_marker_a307fda4c1e12cf6114d00ff6ded45e0 = L.circleMarker(
+                [31.6269, 74.877],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_d4eec41e3c4868d9e971fe6d3596c2ce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4e324c7786bf94013eb3c121f3bc7b55 = $(`<div id="html_4e324c7786bf94013eb3c121f3bc7b55" style="width: 100.0%; height: 100.0%;">         <b>Amritsar</b><br>         Population: 1,159,227<br>         Charging Stations: 2<br>         Opportunity Score: 579,613         </div>`)[0];
+                popup_d4eec41e3c4868d9e971fe6d3596c2ce.setContent(html_4e324c7786bf94013eb3c121f3bc7b55);
+            
+        
+
+        circle_marker_a307fda4c1e12cf6114d00ff6ded45e0.bindPopup(popup_d4eec41e3c4868d9e971fe6d3596c2ce)
+        ;
+
+        
+    
+    
+            var circle_marker_59837849ca6b1e6fb9f6c8201368bdaa = L.circleMarker(
+                [23.3556, 85.3347],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_12576000643c9d82b724aec58b5d8abd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f0bf8c838ce833c3761ae7b034ddd9aa = $(`<div id="html_f0bf8c838ce833c3761ae7b034ddd9aa" style="width: 100.0%; height: 100.0%;">         <b>Ranchi</b><br>         Population: 1,073,440<br>         Charging Stations: 2<br>         Opportunity Score: 536,720         </div>`)[0];
+                popup_12576000643c9d82b724aec58b5d8abd.setContent(html_f0bf8c838ce833c3761ae7b034ddd9aa);
+            
+        
+
+        circle_marker_59837849ca6b1e6fb9f6c8201368bdaa.bindPopup(popup_12576000643c9d82b724aec58b5d8abd)
+        ;
+
+        
+    
+    
+            var circle_marker_cb0eb67ea571d5cfcefefbae6e64594a = L.circleMarker(
+                [22.2969, 70.7984],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_6732a9916b54b048a8fd1ef22ee0257c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b85c9fffeb334a42c1b9437e1ea7c263 = $(`<div id="html_b85c9fffeb334a42c1b9437e1ea7c263" style="width: 100.0%; height: 100.0%;">         <b>Rajkot</b><br>         Population: 2,043,000<br>         Charging Stations: 4<br>         Opportunity Score: 510,750         </div>`)[0];
+                popup_6732a9916b54b048a8fd1ef22ee0257c.setContent(html_b85c9fffeb334a42c1b9437e1ea7c263);
+            
+        
+
+        circle_marker_cb0eb67ea571d5cfcefefbae6e64594a.bindPopup(popup_6732a9916b54b048a8fd1ef22ee0257c)
+        ;
+
+        
+    
+    
+            var circle_marker_71339a593bcbb2b95affe2bbce749966 = L.circleMarker(
+                [19.18, 72.9633],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_704c0c02515ab76fa90873389af6f20f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8d615f49a81848d254e348dbda6e8ef2 = $(`<div id="html_8d615f49a81848d254e348dbda6e8ef2" style="width: 100.0%; height: 100.0%;">         <b>Thane</b><br>         Population: 1,886,941<br>         Charging Stations: 4<br>         Opportunity Score: 471,735         </div>`)[0];
+                popup_704c0c02515ab76fa90873389af6f20f.setContent(html_8d615f49a81848d254e348dbda6e8ef2);
+            
+        
+
+        circle_marker_71339a593bcbb2b95affe2bbce749966.bindPopup(popup_704c0c02515ab76fa90873389af6f20f)
+        ;
+
+        
+    
+    
+            var circle_marker_5f35a1d4b8c697931f1746d95312fe38 = L.circleMarker(
+                [19.0758, 72.8775],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_b2839582eb27728186da836d1fdec1da = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_84a719a35e47969fb86e0643366e806e = $(`<div id="html_84a719a35e47969fb86e0643366e806e" style="width: 100.0%; height: 100.0%;">         <b>Mumbai</b><br>         Population: 24,973,000<br>         Charging Stations: 65<br>         Opportunity Score: 384,200         </div>`)[0];
+                popup_b2839582eb27728186da836d1fdec1da.setContent(html_84a719a35e47969fb86e0643366e806e);
+            
+        
+
+        circle_marker_5f35a1d4b8c697931f1746d95312fe38.bindPopup(popup_b2839582eb27728186da836d1fdec1da)
+        ;
+
+        
+    
+    
+            var circle_marker_223ee86ca43eb0db078f0e9c3928f8b3 = L.circleMarker(
+                [26.847, 80.947],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_faf137a72ef6703f9ec78a75b5ee9a7a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_190d07ad3e4614eb0e951e81e45b3232 = $(`<div id="html_190d07ad3e4614eb0e951e81e45b3232" style="width: 100.0%; height: 100.0%;">         <b>Lucknow</b><br>         Population: 3,382,000<br>         Charging Stations: 9<br>         Opportunity Score: 375,777         </div>`)[0];
+                popup_faf137a72ef6703f9ec78a75b5ee9a7a.setContent(html_190d07ad3e4614eb0e951e81e45b3232);
+            
+        
+
+        circle_marker_223ee86ca43eb0db078f0e9c3928f8b3.bindPopup(popup_faf137a72ef6703f9ec78a75b5ee9a7a)
+        ;
+
+        
+    
+    
+            var circle_marker_31eb4d7ae34cbe60e8f1413d2e8706d1 = L.circleMarker(
+                [21.1497, 79.0806],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_91dc36f15c878e7dd7c16e9d749afb4b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_763ceb82ff7d5a6e64cd668773e25d75 = $(`<div id="html_763ceb82ff7d5a6e64cd668773e25d75" style="width: 100.0%; height: 100.0%;">         <b>Nagpur</b><br>         Population: 2,405,665<br>         Charging Stations: 8<br>         Opportunity Score: 300,708         </div>`)[0];
+                popup_91dc36f15c878e7dd7c16e9d749afb4b.setContent(html_763ceb82ff7d5a6e64cd668773e25d75);
+            
+        
+
+        circle_marker_31eb4d7ae34cbe60e8f1413d2e8706d1.bindPopup(popup_91dc36f15c878e7dd7c16e9d749afb4b)
+        ;
+
+        
+    
+    
+            var circle_marker_f425362bb23c08c1fd0532aa5f4bc354 = L.circleMarker(
+                [26.1806, 91.7502],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_a4c93e5dbf9b326fa272e000b8160bcb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e67a87536eb51f799246752fda58e757 = $(`<div id="html_e67a87536eb51f799246752fda58e757" style="width: 100.0%; height: 100.0%;">         <b>Guwahati</b><br>         Population: 2,376,654<br>         Charging Stations: 8<br>         Opportunity Score: 297,081         </div>`)[0];
+                popup_a4c93e5dbf9b326fa272e000b8160bcb.setContent(html_e67a87536eb51f799246752fda58e757);
+            
+        
+
+        circle_marker_f425362bb23c08c1fd0532aa5f4bc354.bindPopup(popup_a4c93e5dbf9b326fa272e000b8160bcb)
+        ;
+
+        
+    
+    
+            var circle_marker_38050d4f253a866b0c90f673e89e4cc2 = L.circleMarker(
+                [23.0219, 72.5797],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_ebcc6f89967e0e1896d96ba51fc2d62b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5afb9848f753eddfcf6969803a5578d7 = $(`<div id="html_5afb9848f753eddfcf6969803a5578d7" style="width: 100.0%; height: 100.0%;">         <b>Ahmedabad</b><br>         Population: 9,272,670<br>         Charging Stations: 32<br>         Opportunity Score: 289,770         </div>`)[0];
+                popup_ebcc6f89967e0e1896d96ba51fc2d62b.setContent(html_5afb9848f753eddfcf6969803a5578d7);
+            
+        
+
+        circle_marker_38050d4f253a866b0c90f673e89e4cc2.bindPopup(popup_ebcc6f89967e0e1896d96ba51fc2d62b)
+        ;
+
+        
+    
+    
+            var circle_marker_1f5ace9e2d987696a5a49453c70b0f07 = L.circleMarker(
+                [28.4167, 77.3],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_7fb09555bfd9d59e456b6b64cf1c61a8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_12c6280289ffc4bf136d0e416d42ae9f = $(`<div id="html_12c6280289ffc4bf136d0e416d42ae9f" style="width: 100.0%; height: 100.0%;">         <b>Faridabad</b><br>         Population: 1,404,653<br>         Charging Stations: 5<br>         Opportunity Score: 280,930         </div>`)[0];
+                popup_7fb09555bfd9d59e456b6b64cf1c61a8.setContent(html_12c6280289ffc4bf136d0e416d42ae9f);
+            
+        
+
+        circle_marker_1f5ace9e2d987696a5a49453c70b0f07.bindPopup(popup_7fb09555bfd9d59e456b6b64cf1c61a8)
+        ;
+
+        
+    
+    
+            var circle_marker_14ec1a7e1b527e323aac29d2dc977911 = L.circleMarker(
+                [30.7364, 76.7883],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_1aaf58644ff1eca3a60c7547cf40c9a6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_808c8f1cc7f3af10905dea1fed8c34b4 = $(`<div id="html_808c8f1cc7f3af10905dea1fed8c34b4" style="width: 100.0%; height: 100.0%;">         <b>Chandigarh</b><br>         Population: 1,026,459<br>         Charging Stations: 4<br>         Opportunity Score: 256,614         </div>`)[0];
+                popup_1aaf58644ff1eca3a60c7547cf40c9a6.setContent(html_808c8f1cc7f3af10905dea1fed8c34b4);
+            
+        
+
+        circle_marker_14ec1a7e1b527e323aac29d2dc977911.bindPopup(popup_1aaf58644ff1eca3a60c7547cf40c9a6)
+        ;
+
+        
+    
+    
+            var circle_marker_408a2ff6e2a48930492bc8edfc1794b6 = L.circleMarker(
+                [19.88, 75.32],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_4a3353970d48ec68d85a454abd54cf96 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d220f9eac1c9aae1a77d2c5c62e2f513 = $(`<div id="html_d220f9eac1c9aae1a77d2c5c62e2f513" style="width: 100.0%; height: 100.0%;">         <b>Aurangabad</b><br>         Population: 1,175,116<br>         Charging Stations: 5<br>         Opportunity Score: 235,023         </div>`)[0];
+                popup_4a3353970d48ec68d85a454abd54cf96.setContent(html_d220f9eac1c9aae1a77d2c5c62e2f513);
+            
+        
+
+        circle_marker_408a2ff6e2a48930492bc8edfc1794b6.bindPopup(popup_4a3353970d48ec68d85a454abd54cf96)
+        ;
+
+        
+    
+    
+            var circle_marker_96a59a0dd431dd38ed306b6cb48a252b = L.circleMarker(
+                [28.6667, 77.4167],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_6e32a8349bad9d017a4604337abbc6fb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8d85ee39fa541b9e932c749be310b804 = $(`<div id="html_8d85ee39fa541b9e932c749be310b804" style="width: 100.0%; height: 100.0%;">         <b>Ghaziabad</b><br>         Population: 2,375,820<br>         Charging Stations: 11<br>         Opportunity Score: 215,983         </div>`)[0];
+                popup_6e32a8349bad9d017a4604337abbc6fb.setContent(html_8d85ee39fa541b9e932c749be310b804);
+            
+        
+
+        circle_marker_96a59a0dd431dd38ed306b6cb48a252b.bindPopup(popup_6e32a8349bad9d017a4604337abbc6fb)
+        ;
+
+        
+    
+    
+            var circle_marker_15b5d749bfb52f51e65fe43248f86910 = L.circleMarker(
+                [17.6939, 83.2922],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_5c85640029ab04856c4efb74732223af = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b3f6a4ba4ced0c8d8852ecb802fa2a76 = $(`<div id="html_b3f6a4ba4ced0c8d8852ecb802fa2a76" style="width: 100.0%; height: 100.0%;">         <b>Visakhapatnam</b><br>         Population: 2,035,922<br>         Charging Stations: 10<br>         Opportunity Score: 203,592         </div>`)[0];
+                popup_5c85640029ab04856c4efb74732223af.setContent(html_b3f6a4ba4ced0c8d8852ecb802fa2a76);
+            
+        
+
+        circle_marker_15b5d749bfb52f51e65fe43248f86910.bindPopup(popup_5c85640029ab04856c4efb74732223af)
+        ;
+
+        
+    
+    
+            var circle_marker_914de1ed0fd0c08b437a909ce0635a76 = L.circleMarker(
+                [22.7186, 75.855],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_26f1abbf929835214b26f365763cf36b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5a527fed9ec92e6bd81f6c310538f57e = $(`<div id="html_5a527fed9ec92e6bd81f6c310538f57e" style="width: 100.0%; height: 100.0%;">         <b>Indore</b><br>         Population: 1,994,397<br>         Charging Stations: 10<br>         Opportunity Score: 199,439         </div>`)[0];
+                popup_26f1abbf929835214b26f365763cf36b.setContent(html_5a527fed9ec92e6bd81f6c310538f57e);
+            
+        
+
+        circle_marker_914de1ed0fd0c08b437a909ce0635a76.bindPopup(popup_26f1abbf929835214b26f365763cf36b)
+        ;
+
+        
+    
+    
+            var circle_marker_05d236f1ab305d8af1a52cdfb684dc6a = L.circleMarker(
+                [9.9197, 78.1194],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_5ce57303c925a7c6cec3080e0b0615a3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_abfd4fd91d7a739d090dd52b6fe34fd6 = $(`<div id="html_abfd4fd91d7a739d090dd52b6fe34fd6" style="width: 100.0%; height: 100.0%;">         <b>Madurai</b><br>         Population: 1,561,129<br>         Charging Stations: 8<br>         Opportunity Score: 195,141         </div>`)[0];
+                popup_5ce57303c925a7c6cec3080e0b0615a3.setContent(html_abfd4fd91d7a739d090dd52b6fe34fd6);
+            
+        
+
+        circle_marker_05d236f1ab305d8af1a52cdfb684dc6a.bindPopup(popup_5ce57303c925a7c6cec3080e0b0615a3)
+        ;
+
+        
+    
+    
+            var circle_marker_f9de49c3becd35128cbe9349751cd1d7 = L.circleMarker(
+                [13.0825, 80.275],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_796a30a5344b8cca59edd33113e6d5dd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_549a7a275785896f9e34172feb441e98 = $(`<div id="html_549a7a275785896f9e34172feb441e98" style="width: 100.0%; height: 100.0%;">         <b>Chennai</b><br>         Population: 12,395,000<br>         Charging Stations: 66<br>         Opportunity Score: 187,803         </div>`)[0];
+                popup_796a30a5344b8cca59edd33113e6d5dd.setContent(html_549a7a275785896f9e34172feb441e98);
+            
+        
+
+        circle_marker_f9de49c3becd35128cbe9349751cd1d7.bindPopup(popup_796a30a5344b8cca59edd33113e6d5dd)
+        ;
+
+        
+    
+    
+            var circle_marker_7e3e25f9538883d2e56c4718e9b50ca1 = L.circleMarker(
+                [18.5211, 73.8553],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_60f8c3f04ed781b41f511afb86847e61 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c3c73b26977766055e3453f557ab8731 = $(`<div id="html_c3c73b26977766055e3453f557ab8731" style="width: 100.0%; height: 100.0%;">         <b>Pune</b><br>         Population: 8,231,000<br>         Charging Stations: 46<br>         Opportunity Score: 178,934         </div>`)[0];
+                popup_60f8c3f04ed781b41f511afb86847e61.setContent(html_c3c73b26977766055e3453f557ab8731);
+            
+        
+
+        circle_marker_7e3e25f9538883d2e56c4718e9b50ca1.bindPopup(popup_60f8c3f04ed781b41f511afb86847e61)
+        ;
+
+        
+    
+    
+            var circle_marker_f53cd2eaf1e79f71549e31dc7127ebfc = L.circleMarker(
+                [11.0008, 76.9633],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_f1030feca14091ee036b6e0b380e6691 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5ceefbeb420145033a374e095a47e676 = $(`<div id="html_5ceefbeb420145033a374e095a47e676" style="width: 100.0%; height: 100.0%;">         <b>Coimbatore</b><br>         Population: 2,136,916<br>         Charging Stations: 14<br>         Opportunity Score: 152,636         </div>`)[0];
+                popup_f1030feca14091ee036b6e0b380e6691.setContent(html_5ceefbeb420145033a374e095a47e676);
+            
+        
+
+        circle_marker_f53cd2eaf1e79f71549e31dc7127ebfc.bindPopup(popup_f1030feca14091ee036b6e0b380e6691)
+        ;
+
+        
+    
+    
+            var circle_marker_a31a5ef3c74238670a43a73afb0831fd = L.circleMarker(
+                [17.3617, 78.4747],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_de3b8965f9f680215f7e1326cae00074 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bc52a3fe54b8181191a3d13b4f433835 = $(`<div id="html_bc52a3fe54b8181191a3d13b4f433835" style="width: 100.0%; height: 100.0%;">         <b>Hyderabad</b><br>         Population: 7,677,018<br>         Charging Stations: 59<br>         Opportunity Score: 130,118         </div>`)[0];
+                popup_de3b8965f9f680215f7e1326cae00074.setContent(html_bc52a3fe54b8181191a3d13b4f433835);
+            
+        
+
+        circle_marker_a31a5ef3c74238670a43a73afb0831fd.bindPopup(popup_de3b8965f9f680215f7e1326cae00074)
+        ;
+
+        
+    
+    
+            var circle_marker_21f8ec45c2ede4db3602d5dceefe532c = L.circleMarker(
+                [26.915, 75.82],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_ad89582e80d167766164bb2437cd52a7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ef0010443cedf59d966e82d3bbf3e5e3 = $(`<div id="html_ef0010443cedf59d966e82d3bbf3e5e3" style="width: 100.0%; height: 100.0%;">         <b>Jaipur</b><br>         Population: 3,073,350<br>         Charging Stations: 24<br>         Opportunity Score: 128,056         </div>`)[0];
+                popup_ad89582e80d167766164bb2437cd52a7.setContent(html_ef0010443cedf59d966e82d3bbf3e5e3);
+            
+        
+
+        circle_marker_21f8ec45c2ede4db3602d5dceefe532c.bindPopup(popup_ad89582e80d167766164bb2437cd52a7)
+        ;
+
+        
+    
+    
+            var circle_marker_6858d13ac02b345afb2380610720f327 = L.circleMarker(
+                [28.66, 77.23],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_86546b2aaa99b6fefbd7543facc6ade3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aee9fe9b286f3da2813f0b9e4e0466f8 = $(`<div id="html_aee9fe9b286f3da2813f0b9e4e0466f8" style="width: 100.0%; height: 100.0%;">         <b>Delhi</b><br>         Population: 16,349,831<br>         Charging Stations: 147<br>         Opportunity Score: 111,223         </div>`)[0];
+                popup_86546b2aaa99b6fefbd7543facc6ade3.setContent(html_aee9fe9b286f3da2813f0b9e4e0466f8);
+            
+        
+
+        circle_marker_6858d13ac02b345afb2380610720f327.bindPopup(popup_86546b2aaa99b6fefbd7543facc6ade3)
+        ;
+
+        
+    
+    
+            var circle_marker_b3ad55ff9bbeaf6b92b3056a509961b2 = L.circleMarker(
+                [12.9791, 77.5913],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_171f3e6ace140395f2e754c753db505f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ea0bf34478c0254a746e16495a2e2940 = $(`<div id="html_ea0bf34478c0254a746e16495a2e2940" style="width: 100.0%; height: 100.0%;">         <b>Bangalore</b><br>         Population: 10,456,000<br>         Charging Stations: 110<br>         Opportunity Score: 95,054         </div>`)[0];
+                popup_171f3e6ace140395f2e754c753db505f.setContent(html_ea0bf34478c0254a746e16495a2e2940);
+            
+        
+
+        circle_marker_b3ad55ff9bbeaf6b92b3056a509961b2.bindPopup(popup_171f3e6ace140395f2e754c753db505f)
+        ;
+
+        
+    
+    
+            var circle_marker_8ea6ec9593ba6d1abd5acb789c9964ce = L.circleMarker(
+                [22.8, 86.1833],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_b4388db344ef2a20036eec0b3831e3a4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a9a172d4acd6f349866229c86703c75c = $(`<div id="html_a9a172d4acd6f349866229c86703c75c" style="width: 100.0%; height: 100.0%;">         <b>Jamshedpur</b><br>         Population: 629,659<br>         Charging Stations: 7<br>         Opportunity Score: 89,951         </div>`)[0];
+                popup_b4388db344ef2a20036eec0b3831e3a4.setContent(html_a9a172d4acd6f349866229c86703c75c);
+            
+        
+
+        circle_marker_8ea6ec9593ba6d1abd5acb789c9964ce.bindPopup(popup_b4388db344ef2a20036eec0b3831e3a4)
+        ;
+
+        
+    
+    
+            var circle_marker_91c4be5ae84574aba5b9421a8c53d59b = L.circleMarker(
+                [21.2379, 81.6337],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_ab2e3866321c74864dbb463cda3bfb6e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ad2c8b3787492ca1b9ffd61eb7dca7d6 = $(`<div id="html_ad2c8b3787492ca1b9ffd61eb7dca7d6" style="width: 100.0%; height: 100.0%;">         <b>Raipur</b><br>         Population: 1,010,087<br>         Charging Stations: 13<br>         Opportunity Score: 77,699         </div>`)[0];
+                popup_ab2e3866321c74864dbb463cda3bfb6e.setContent(html_ad2c8b3787492ca1b9ffd61eb7dca7d6);
+            
+        
+
+        circle_marker_91c4be5ae84574aba5b9421a8c53d59b.bindPopup(popup_ab2e3866321c74864dbb463cda3bfb6e)
+        ;
+
+        
+    
+    
+            var circle_marker_ad67e81fb5b045e93a6b9a8704f8777e = L.circleMarker(
+                [8.4875, 76.9525],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_3e137796b27a914c334b2093485d4971 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d5f53a3bc7e04f9efe5c35f6682658b4 = $(`<div id="html_d5f53a3bc7e04f9efe5c35f6682658b4" style="width: 100.0%; height: 100.0%;">         <b>Thiruvananthapuram</b><br>         Population: 743,691<br>         Charging Stations: 17<br>         Opportunity Score: 43,746         </div>`)[0];
+                popup_3e137796b27a914c334b2093485d4971.setContent(html_d5f53a3bc7e04f9efe5c35f6682658b4);
+            
+        
+
+        circle_marker_ad67e81fb5b045e93a6b9a8704f8777e.bindPopup(popup_3e137796b27a914c334b2093485d4971)
+        ;
+
+        
+    
+    
+            var circle_marker_8685eba3a2c54326d931df9608a0ec5d = L.circleMarker(
+                [9.9667, 76.2833],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_3f6aa1ac057370baf53db549211d1586 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_799c97a38161fc203713ad00e1521340 = $(`<div id="html_799c97a38161fc203713ad00e1521340" style="width: 100.0%; height: 100.0%;">         <b>Kochi</b><br>         Population: 677,381<br>         Charging Stations: 22<br>         Opportunity Score: 30,790         </div>`)[0];
+                popup_3f6aa1ac057370baf53db549211d1586.setContent(html_799c97a38161fc203713ad00e1521340);
+            
+        
+
+        circle_marker_8685eba3a2c54326d931df9608a0ec5d.bindPopup(popup_3f6aa1ac057370baf53db549211d1586)
+        ;
+
+        
+    
+    
+            var circle_marker_cc77e490ec1416ca25ae0a6b4707ae1f = L.circleMarker(
+                [28.4667, 77.0333],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_e784d0963971ac1d41335dae4fd47611);
+        
+    
+        var popup_dfb8ba77a1f8f0d93394f2d2a6de9429 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_13d6692b63840bdd48fae292a3d281db = $(`<div id="html_13d6692b63840bdd48fae292a3d281db" style="width: 100.0%; height: 100.0%;">         <b>Gurugram</b><br>         Population: 876,824<br>         Charging Stations: 45<br>         Opportunity Score: 19,484         </div>`)[0];
+                popup_dfb8ba77a1f8f0d93394f2d2a6de9429.setContent(html_13d6692b63840bdd48fae292a3d281db);
+            
+        
+
+        circle_marker_cc77e490ec1416ca25ae0a6b4707ae1f.bindPopup(popup_dfb8ba77a1f8f0d93394f2d2a6de9429)
+        ;
+
+        
+    
+</script>
+</html>
